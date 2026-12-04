@@ -1,6 +1,6 @@
 {
   "meta": {
-    "actualizado": "2026-12-03",
+    "actualizado": "2026-12-04",
     "parametros": {
       "techos": {
         "closed": 100,
@@ -22,13 +22,13 @@
       "paquete": "P1",
       "nombre": "Constancias, Certificados e Inscripciones",
       "avance_total": 58.2,
-      "peso": 32
+      "peso": 31.9
     },
     {
       "paquete": "P2",
       "nombre": "Modificaciones, Anulaciones y Devoluciones",
       "avance_total": 48.2,
-      "peso": 32.1
+      "peso": 32.2
     },
     {
       "paquete": "P3",
@@ -54,7 +54,7 @@
       "aporte_desarrollo": 59.5,
       "aporte_qa": 0,
       "avance_total": 59.5,
-      "peso": 13.11
+      "peso": 13.1
     },
     {
       "paquete": "P2",
@@ -64,15 +64,15 @@
       "hu_count": 2,
       "tareas_construccion": 9300,
       "bugs": 40,
-      "horas_esperadas": 53600,
+      "horas_esperadas": 54200,
       "multiplicador": 1.35,
-      "horas_ponderadas": 724,
-      "avance_desarrollo": 80.4,
+      "horas_ponderadas": 732,
+      "avance_desarrollo": 80.5,
       "aprobado_qa": "No",
       "aporte_desarrollo": 56.3,
       "aporte_qa": 0,
       "avance_total": 56.3,
-      "peso": 5.75
+      "peso": 5.81
     },
     {
       "paquete": "P2",
@@ -108,7 +108,7 @@
       "aporte_desarrollo": 59.5,
       "aporte_qa": 0,
       "avance_total": 59.5,
-      "peso": 8.12
+      "peso": 8.11
     },
     {
       "paquete": "P2",
@@ -134,7 +134,7 @@
       "nombre": "Inscripción de beneficiario (a) esposo (a) o compañero (a) de vida",
       "grupo": "G-06-07",
       "hu_count": 2,
-      "tareas_construccion": 4000,
+      "tareas_construccion": 4200,
       "bugs": 11,
       "horas_esperadas": 17250,
       "multiplicador": 1.35,
@@ -152,7 +152,7 @@
       "nombre": "Inscripción de beneficiario hijo (a) de 0 a 18 años",
       "grupo": "G-06-07",
       "hu_count": 2,
-      "tareas_construccion": 4000,
+      "tareas_construccion": 4200,
       "bugs": 11,
       "horas_esperadas": 17250,
       "multiplicador": 1.35,
@@ -324,7 +324,7 @@
       "aporte_desarrollo": 53.1,
       "aporte_qa": 0,
       "avance_total": 53.1,
-      "peso": 2.74
+      "peso": 2.73
     },
     {
       "paquete": "P3",
@@ -405,7 +405,7 @@
       "grupo": "G-23-24",
       "hu_count": 4,
       "tareas_construccion": 2150,
-      "bugs": 2,
+      "bugs": 3,
       "horas_esperadas": 28550,
       "multiplicador": 1.9,
       "horas_ponderadas": 542,
@@ -423,7 +423,7 @@
       "grupo": "G-23-24",
       "hu_count": 4,
       "tareas_construccion": 2150,
-      "bugs": 2,
+      "bugs": 3,
       "horas_esperadas": 28550,
       "multiplicador": 1.9,
       "horas_ponderadas": 542,
