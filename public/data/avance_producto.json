@@ -1,6 +1,6 @@
 {
   "meta": {
-    "actualizado": "2026-12-06",
+    "actualizado": "2026-12-07",
     "parametros": {
       "techos": {
         "closed": 100,
@@ -98,8 +98,8 @@
       "nombre": "Inscripción de trabajadores",
       "grupo": "T04",
       "hu_count": 4,
-      "tareas_construccion": 15900,
-      "bugs": 89,
+      "tareas_construccion": 16100,
+      "bugs": 90,
       "horas_esperadas": 76200,
       "multiplicador": 1.35,
       "horas_ponderadas": 1029,
