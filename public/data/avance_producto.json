@@ -1,6 +1,6 @@
 {
   "meta": {
-    "actualizado": "2026-12-07",
+    "actualizado": "2026-12-08",
     "parametros": {
       "techos": {
         "closed": 100,
@@ -22,19 +22,19 @@
       "paquete": "P1",
       "nombre": "Constancias, Certificados e Inscripciones",
       "avance_total": 58.2,
-      "peso": 32.1
+      "peso": 32
     },
     {
       "paquete": "P2",
       "nombre": "Modificaciones, Anulaciones y Devoluciones",
-      "avance_total": 48.2,
-      "peso": 32.2
+      "avance_total": 48.3,
+      "peso": 32.3
     },
     {
       "paquete": "P3",
       "nombre": "Inspecciones y Prestaciones Económicas",
       "avance_total": 13.4,
-      "peso": 35.8
+      "peso": 35.7
     }
   ],
   "tramites": [
@@ -54,7 +54,7 @@
       "aporte_desarrollo": 59.5,
       "aporte_qa": 0,
       "avance_total": 59.5,
-      "peso": 13.13
+      "peso": 13.11
     },
     {
       "paquete": "P2",
@@ -64,15 +64,15 @@
       "hu_count": 2,
       "tareas_construccion": 9600,
       "bugs": 40,
-      "horas_esperadas": 55400,
+      "horas_esperadas": 56300,
       "multiplicador": 1.35,
-      "horas_ponderadas": 748,
+      "horas_ponderadas": 760,
       "avance_desarrollo": 80.6,
       "aprobado_qa": "No",
       "aporte_desarrollo": 56.4,
       "aporte_qa": 0,
       "avance_total": 56.4,
-      "peso": 5.92
+      "peso": 6.01
     },
     {
       "paquete": "P2",
@@ -108,7 +108,7 @@
       "aporte_desarrollo": 59.5,
       "aporte_qa": 0,
       "avance_total": 59.5,
-      "peso": 8.15
+      "peso": 8.14
     },
     {
       "paquete": "P2",
@@ -118,15 +118,15 @@
       "hu_count": 1,
       "tareas_construccion": 3600,
       "bugs": 14,
-      "horas_esperadas": 19200,
+      "horas_esperadas": 19500,
       "multiplicador": 1.35,
-      "horas_ponderadas": 259,
+      "horas_ponderadas": 263,
       "avance_desarrollo": 85,
       "aprobado_qa": "No",
       "aporte_desarrollo": 59.5,
       "aporte_qa": 0,
       "avance_total": 59.5,
-      "peso": 2.05
+      "peso": 2.08
     },
     {
       "paquete": "P1",
@@ -144,7 +144,7 @@
       "aporte_desarrollo": 59.5,
       "aporte_qa": 0,
       "avance_total": 59.5,
-      "peso": 1.88
+      "peso": 1.87
     },
     {
       "paquete": "P1",
@@ -162,7 +162,7 @@
       "aporte_desarrollo": 59.5,
       "aporte_qa": 0,
       "avance_total": 59.5,
-      "peso": 1.88
+      "peso": 1.87
     },
     {
       "paquete": "P3",
@@ -180,7 +180,7 @@
       "aporte_desarrollo": 0,
       "aporte_qa": 0,
       "avance_total": 0,
-      "peso": 4.44
+      "peso": 4.43
     },
     {
       "paquete": "P2",
@@ -190,15 +190,15 @@
       "hu_count": 1,
       "tareas_construccion": 4000,
       "bugs": 10,
-      "horas_esperadas": 16300,
+      "horas_esperadas": 16600,
       "multiplicador": 1,
-      "horas_ponderadas": 163,
+      "horas_ponderadas": 166,
       "avance_desarrollo": 85,
       "aprobado_qa": "No",
       "aporte_desarrollo": 59.5,
       "aporte_qa": 0,
       "avance_total": 59.5,
-      "peso": 1.29
+      "peso": 1.31
     },
     {
       "paquete": "P3",
@@ -216,7 +216,7 @@
       "aporte_desarrollo": 0,
       "aporte_qa": 0,
       "avance_total": 0,
-      "peso": 1.84
+      "peso": 1.83
     },
     {
       "paquete": "P1",
@@ -270,7 +270,7 @@
       "aporte_desarrollo": 6.9,
       "aporte_qa": 0,
       "avance_total": 6.9,
-      "peso": 8.43
+      "peso": 8.41
     },
     {
       "paquete": "P3",
@@ -288,7 +288,7 @@
       "aporte_desarrollo": 5.2,
       "aporte_qa": 0,
       "avance_total": 5.2,
-      "peso": 6.02
+      "peso": 6.01
     },
     {
       "paquete": "P1",
@@ -360,7 +360,7 @@
       "aporte_desarrollo": 6.7,
       "aporte_qa": 0,
       "avance_total": 6.7,
-      "peso": 2.41
+      "peso": 2.4
     },
     {
       "paquete": "P3",
@@ -378,7 +378,7 @@
       "aporte_desarrollo": 2.2,
       "aporte_qa": 0,
       "avance_total": 2.2,
-      "peso": 2.41
+      "peso": 2.4
     },
     {
       "paquete": "P3",
@@ -414,7 +414,7 @@
       "aporte_desarrollo": 25.9,
       "aporte_qa": 0,
       "avance_total": 25.9,
-      "peso": 4.3
+      "peso": 4.29
     },
     {
       "paquete": "P2",
@@ -432,7 +432,7 @@
       "aporte_desarrollo": 25.9,
       "aporte_qa": 0,
       "avance_total": 25.9,
-      "peso": 4.3
+      "peso": 4.29
     },
     {
       "paquete": "P2",
@@ -450,7 +450,7 @@
       "aporte_desarrollo": 58.3,
       "aporte_qa": 0,
       "avance_total": 58.3,
-      "peso": 4.29
+      "peso": 4.28
     },
     {
       "paquete": "P1",
