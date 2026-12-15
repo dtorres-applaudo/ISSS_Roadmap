@@ -1,6 +1,6 @@
 {
   "meta": {
-    "actualizado": "2026-12-14",
+    "actualizado": "2026-12-15",
     "parametros": {
       "techos": {
         "closed": 100,
@@ -34,7 +34,7 @@
       "paquete": "P3",
       "nombre": "Inspecciones y Prestaciones Económicas",
       "avance_total": 13.4,
-      "peso": 35.5
+      "peso": 35.4
     }
   ],
   "tramites": [
@@ -46,15 +46,15 @@
       "hu_count": 2,
       "tareas_construccion": 21900,
       "bugs": 176,
-      "horas_esperadas": 101100,
+      "horas_esperadas": 101700,
       "multiplicador": 1.65,
-      "horas_ponderadas": 1668,
+      "horas_ponderadas": 1678,
       "avance_desarrollo": 85,
       "aprobado_qa": "No",
       "aporte_desarrollo": 59.5,
       "aporte_qa": 0,
       "avance_total": 59.5,
-      "peso": 13.12
+      "peso": 13.17
     },
     {
       "paquete": "P2",
@@ -62,17 +62,17 @@
       "nombre": "Modificación en la inscripción de patronos",
       "grupo": "T02",
       "hu_count": 2,
-      "tareas_construccion": 10100,
+      "tareas_construccion": 10200,
       "bugs": 40,
-      "horas_esperadas": 56900,
+      "horas_esperadas": 57200,
       "multiplicador": 1.35,
-      "horas_ponderadas": 768,
+      "horas_ponderadas": 772,
       "avance_desarrollo": 80.7,
       "aprobado_qa": "No",
       "aporte_desarrollo": 56.5,
       "aporte_qa": 0,
       "avance_total": 56.5,
-      "peso": 6.04
+      "peso": 6.06
     },
     {
       "paquete": "P2",
@@ -90,7 +90,7 @@
       "aporte_desarrollo": 59.5,
       "aporte_qa": 0,
       "avance_total": 59.5,
-      "peso": 4.33
+      "peso": 4.32
     },
     {
       "paquete": "P1",
@@ -108,7 +108,7 @@
       "aporte_desarrollo": 59.5,
       "aporte_qa": 0,
       "avance_total": 59.5,
-      "peso": 8.34
+      "peso": 8.33
     },
     {
       "paquete": "P2",
@@ -134,17 +134,17 @@
       "nombre": "Inscripción de beneficiario (a) esposo (a) o compañero (a) de vida",
       "grupo": "G-06-07",
       "hu_count": 2,
-      "tareas_construccion": 4350,
+      "tareas_construccion": 4450,
       "bugs": 12,
-      "horas_esperadas": 18000,
+      "horas_esperadas": 18150,
       "multiplicador": 1.35,
-      "horas_ponderadas": 243,
+      "horas_ponderadas": 245,
       "avance_desarrollo": 85,
       "aprobado_qa": "No",
       "aporte_desarrollo": 59.5,
       "aporte_qa": 0,
       "avance_total": 59.5,
-      "peso": 1.91
+      "peso": 1.92
     },
     {
       "paquete": "P1",
@@ -152,17 +152,17 @@
       "nombre": "Inscripción de beneficiario hijo (a) de 0 a 18 años",
       "grupo": "G-06-07",
       "hu_count": 2,
-      "tareas_construccion": 4350,
+      "tareas_construccion": 4450,
       "bugs": 12,
-      "horas_esperadas": 18000,
+      "horas_esperadas": 18150,
       "multiplicador": 1.35,
-      "horas_ponderadas": 243,
+      "horas_ponderadas": 245,
       "avance_desarrollo": 85,
       "aprobado_qa": "No",
       "aporte_desarrollo": 59.5,
       "aporte_qa": 0,
       "avance_total": 59.5,
-      "peso": 1.91
+      "peso": 1.92
     },
     {
       "paquete": "P3",
@@ -234,7 +234,7 @@
       "aporte_desarrollo": 45.7,
       "aporte_qa": 0,
       "avance_total": 45.7,
-      "peso": 1.43
+      "peso": 1.42
     },
     {
       "paquete": "P3",
@@ -270,7 +270,7 @@
       "aporte_desarrollo": 6.9,
       "aporte_qa": 0,
       "avance_total": 6.9,
-      "peso": 8.37
+      "peso": 8.35
     },
     {
       "paquete": "P3",
@@ -288,7 +288,7 @@
       "aporte_desarrollo": 5.2,
       "aporte_qa": 0,
       "avance_total": 5.2,
-      "peso": 5.98
+      "peso": 5.97
     },
     {
       "paquete": "P1",
@@ -342,7 +342,7 @@
       "aporte_desarrollo": 59.5,
       "aporte_qa": 0,
       "avance_total": 59.5,
-      "peso": 1.2
+      "peso": 1.19
     },
     {
       "paquete": "P3",
@@ -450,7 +450,7 @@
       "aporte_desarrollo": 58.3,
       "aporte_qa": 0,
       "avance_total": 58.3,
-      "peso": 4.26
+      "peso": 4.25
     },
     {
       "paquete": "P1",
