@@ -1,6 +1,6 @@
 {
   "meta": {
-    "actualizado": "2026-12-21",
+    "actualizado": "2026-12-22",
     "parametros": {
       "techos": {
         "closed": 100,
@@ -13,15 +13,15 @@
     }
   },
   "producto": {
-    "avance_total": 39,
-    "aporte_desarrollo": 39,
+    "avance_total": 39.1,
+    "aporte_desarrollo": 39.1,
     "aporte_qa": 0
   },
   "paquetes": [
     {
       "paquete": "P1",
       "nombre": "Constancias, Certificados e Inscripciones",
-      "avance_total": 57.2,
+      "avance_total": 57.3,
       "peso": 32.8
     },
     {
@@ -44,8 +44,8 @@
       "nombre": "Inscripción de patronos",
       "grupo": "T01",
       "hu_count": 2,
-      "tareas_construccion": 21900,
-      "bugs": 176,
+      "tareas_construccion": 22000,
+      "bugs": 177,
       "horas_esperadas": 102000,
       "multiplicador": 1.65,
       "horas_ponderadas": 1683,
@@ -99,7 +99,7 @@
       "grupo": "T04",
       "hu_count": 4,
       "tareas_construccion": 16100,
-      "bugs": 91,
+      "bugs": 92,
       "horas_esperadas": 78600,
       "multiplicador": 1.35,
       "horas_ponderadas": 1061,
@@ -139,11 +139,11 @@
       "horas_esperadas": 20900,
       "multiplicador": 1.35,
       "horas_ponderadas": 282,
-      "avance_desarrollo": 74.4,
+      "avance_desarrollo": 75.6,
       "aprobado_qa": "No",
-      "aporte_desarrollo": 52.1,
+      "aporte_desarrollo": 53,
       "aporte_qa": 0,
-      "avance_total": 52.1,
+      "avance_total": 53,
       "peso": 2.2
     },
     {
@@ -157,11 +157,11 @@
       "horas_esperadas": 20900,
       "multiplicador": 1.35,
       "horas_ponderadas": 282,
-      "avance_desarrollo": 74.4,
+      "avance_desarrollo": 75.6,
       "aprobado_qa": "No",
-      "aporte_desarrollo": 52.1,
+      "aporte_desarrollo": 53,
       "aporte_qa": 0,
-      "avance_total": 52.1,
+      "avance_total": 53,
       "peso": 2.2
     },
     {
@@ -242,8 +242,8 @@
       "nombre": "Trámite y pago de auxilio de sepelio",
       "grupo": "T14",
       "hu_count": 2,
-      "tareas_construccion": 6600,
-      "bugs": 5,
+      "tareas_construccion": 6700,
+      "bugs": 8,
       "horas_esperadas": 30400,
       "multiplicador": 1.75,
       "horas_ponderadas": 532,
