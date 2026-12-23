@@ -45,7 +45,7 @@
       "grupo": "T01",
       "hu_count": 2,
       "tareas_construccion": 22000,
-      "bugs": 177,
+      "bugs": 178,
       "horas_esperadas": 102000,
       "multiplicador": 1.65,
       "horas_ponderadas": 1683,
@@ -135,7 +135,7 @@
       "grupo": "G-06-07",
       "hu_count": 2,
       "tareas_construccion": 4550,
-      "bugs": 12,
+      "bugs": 13,
       "horas_esperadas": 20900,
       "multiplicador": 1.35,
       "horas_ponderadas": 282,
@@ -153,7 +153,7 @@
       "grupo": "G-06-07",
       "hu_count": 2,
       "tareas_construccion": 4550,
-      "bugs": 12,
+      "bugs": 13,
       "horas_esperadas": 20900,
       "multiplicador": 1.35,
       "horas_ponderadas": 282,
@@ -243,7 +243,7 @@
       "grupo": "T14",
       "hu_count": 2,
       "tareas_construccion": 6700,
-      "bugs": 8,
+      "bugs": 9,
       "horas_esperadas": 30400,
       "multiplicador": 1.75,
       "horas_ponderadas": 532,
@@ -288,7 +288,7 @@
       "aporte_desarrollo": 5.2,
       "aporte_qa": 0,
       "avance_total": 5.2,
-      "peso": 5.92
+      "peso": 5.91
     },
     {
       "paquete": "P1",
@@ -458,17 +458,17 @@
       "nombre": "Emisión de constancias de no cotizantes",
       "grupo": "T26",
       "hu_count": 2,
-      "tareas_construccion": 3700,
+      "tareas_construccion": 3800,
       "bugs": 3,
-      "horas_esperadas": 16900,
+      "horas_esperadas": 17200,
       "multiplicador": 1.35,
-      "horas_ponderadas": 228,
-      "avance_desarrollo": 70.9,
+      "horas_ponderadas": 232,
+      "avance_desarrollo": 71.2,
       "aprobado_qa": "No",
-      "aporte_desarrollo": 49.6,
+      "aporte_desarrollo": 49.8,
       "aporte_qa": 0,
-      "avance_total": 49.6,
-      "peso": 1.78
+      "avance_total": 49.8,
+      "peso": 1.81
     }
   ]
 }
